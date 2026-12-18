@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<!--#include head-->
+<title data-i18n="book.title">Prendre rendez-vous | Rey Coiffure</title>
+<meta name="description" content="Prenez rendez-vous en ligne chez Rey Coiffure : créez votre compte, choisissez votre prestation et votre créneau.">
+</head>
+<body class="inner">
+<!--#include header-->
+<main id="main">
+  <section class="page-head compact" aria-labelledby="pageTitle">
+    <div class="wrap">
+      <h1 id="pageTitle" class="page-title" data-i18n="book.h1">Prendre rendez-vous</h1>
+      <p class="lead" data-i18n="book.lead">Quelques clics suffisent. Nous ne demandons que votre prénom et votre e-mail.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap book-layout">
+      <div class="book-main">
+        <div class="progress" id="progress">
+          <div class="bar-track" id="progBar" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="1" aria-labelledby="progLabel">
+            <span class="bar-fill" id="progFill"></span>
+          </div>
+          <p class="prog-label" id="progLabel"></p>
+          <ol class="prog-steps plain" id="progSteps">
+            <li data-i="0" data-i18n="prog.account">Compte</li>
+            <li data-i="1" data-i18n="prog.service">Prestation</li>
+            <li data-i="2" data-i18n="prog.slot">Créneau</li>
+            <li data-i="3" data-i18n="prog.confirm">Confirmation</li>
+          </ol>
+        </div>
+        <div id="app" class="panel" tabindex="-1">
+          <noscript><p>Cette page a besoin de JavaScript pour fonctionner. Vous pouvez aussi nous appeler pour réserver.</p></noscript>
+          <p class="muted" data-i18n="book.loading">Chargement…</p>
+        </div>
+      </div>
+      <aside class="book-side" aria-labelledby="sideHours">
+        <h2 class="side-title" id="sideHours" data-i18n="hours.title">Horaires d'ouverture</h2>
+        <table class="hours" id="hoursTable"><tbody></tbody></table>
+        <p class="muted small" data-i18n="hours.note">Les horaires peuvent varier les jours fériés.</p>
+        <p class="muted small" data-i18n="book.cancel">Annulation gratuite jusqu'à 24 h avant le rendez-vous.</p>
+      </aside>
+    </div>
+  </section>
+</main>
+<!--#include footer-->
+<script src="/js/i18n.js" defer></script>
+<script src="/js/app.js" defer></script>
+<script src="/js/booking.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-brand">Rey Coiffure</p>
+      <p class="muted" data-bind="addr">[Adresse à compléter]</p>
+      <p class="muted"><a data-bind="phone" data-href="tel" href="/rendez-vous">[Téléphone à compléter]</a></p>
+    </div>
+    <div>
+      <p class="foot-h" data-i18n="foot.explore">Explorer</p>
+      <ul class="plain">
+        <li><a href="/coiffures" data-i18n="nav.hair">Coiffures</a></li>
+        <li><a href="/soins" data-i18n="nav.care">Soins</a></li>
+        <li><a href="/forfaits" data-i18n="nav.packs">Forfaits</a></li>
+        <li><a href="/rendez-vous" data-i18n="nav.book">Rendez-vous</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="foot-h" data-i18n="foot.legal">Informations</p>
+      <ul class="plain">
+        <li><a href="/confidentialite" data-i18n="foot.privacy">Politique de confidentialité et cookies</a></li>
+        <li><a href="/confidentialite#mentions" data-i18n="foot.notices">Mentions légales</a></li>
+        <li><button class="linklike" type="button" data-open-consent data-i18n="foot.cookies">Gérer mes cookies</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-end"><small class="muted">© <span id="year">2026</span> Rey Coiffure</small></div>
+</footer>
+
+<div class="consent" id="consent" role="dialog" aria-modal="false" aria-labelledby="consentTitle" aria-describedby="consentText" hidden>
+  <h2 id="consentTitle" data-i18n="cc.title">Vos choix sur les cookies</h2>
+  <p id="consentText" data-i18n="cc.text">Nous utilisons uniquement le nécessaire au fonctionnement du site (votre session de connexion). Aucun cookie publicitaire ni de mesure d'audience. Vous pouvez en plus autoriser un contenu externe : la carte Google Maps.</p>
+  <div class="consent-detail" id="consentDetail" hidden>
+    <label class="switch-row"><input type="checkbox" checked disabled><span><strong data-i18n="cc.necessary">Nécessaires</strong><small data-i18n="cc.necessary.d">Connexion sécurisée, langue et thème. Toujours actifs.</small></span></label>
+    <label class="switch-row"><input type="checkbox" id="ccMaps"><span><strong data-i18n="cc.maps">Contenu externe : carte Google Maps</strong><small data-i18n="cc.maps.d">Google peut déposer ses propres cookies. Désactivé par défaut.</small></span></label>
+  </div>
+  <div class="consent-actions">
+    <button type="button" class="btn btn-consent" id="ccRefuse" data-i18n="cc.refuse">Tout refuser</button>
+    <button type="button" class="btn btn-consent" id="ccCustom" aria-expanded="false" aria-controls="consentDetail" data-i18n="cc.custom">Personnaliser</button>
+    <button type="button" class="btn btn-consent" id="ccAccept" data-i18n="cc.accept">Tout accepter</button>
+    <button type="button" class="btn btn-consent" id="ccSave" hidden data-i18n="cc.save">Enregistrer mes choix</button>
+  </div>
+  <p class="consent-more"><a href="/confidentialite#cookies" data-i18n="cc.more">En savoir plus</a></p>
+</div>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<!--#include head-->
+<title data-i18n="home.title">Rey Coiffure : salon de coiffure, soins et rendez-vous en ligne</title>
+<meta name="description" content="Rey Coiffure : coupes, couleurs, soins et forfaits. Prenez rendez-vous en ligne en quelques minutes.">
+</head>
+<body class="home">
+<!--#include header-->
+<main id="main">
+
+  <section class="hero" id="accueil" aria-labelledby="heroTitle">
+    <div class="hero-photo" aria-hidden="true"></div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Salon de coiffure</p>
+      <h1 id="heroTitle" class="hero-title" data-letters="Rey Coiffure" aria-label="Rey Coiffure">Rey Coiffure</h1>
+      <p class="hero-tag" data-i18n="hero.tag">Coupes, couleurs et soins sur mesure, dans une ambiance chaleureuse.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="/rendez-vous" data-i18n="hero.cta1">Prendre rendez-vous</a>
+        <a class="btn btn-ghost btn-lg" href="#etapes" data-i18n="hero.cta2">Comment ça se passe</a>
+      </div>
+      <p class="open-badge" id="openBadge" role="status" hidden></p>
+      <ol class="hero-index plain" aria-label="Nos prestations" data-i18n-attr="aria-label:hero.index">
+        <li><a href="/coiffures"><span class="outline-num" aria-hidden="true">01</span><span data-i18n="nav.hair">Coiffures</span></a></li>
+        <li><a href="/soins"><span class="outline-num" aria-hidden="true">02</span><span data-i18n="nav.care">Soins</span></a></li>
+        <li><a href="/forfaits"><span class="outline-num" aria-hidden="true">03</span><span data-i18n="nav.packs">Forfaits</span></a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="pinned" id="etapes" aria-labelledby="stepsTitle">
+    <div class="pin">
+      <div class="pin-bg" aria-hidden="true"><span class="pin-base"></span><span class="pin-reveal"></span></div>
+      <div class="pin-num outline-num" id="pinNum" aria-hidden="true">01</div>
+      <div class="wrap pin-grid">
+        <div class="pin-copy">
+          <p class="eyebrow" id="stepsTitle" data-i18n="steps.title">Votre visite en 4 étapes</p>
+          <div class="pin-texts" id="pinTexts">
+            <article class="pin-step on" data-step="0">
+              <h2 data-i18n="steps.1.h">Réservez en ligne</h2>
+              <p data-i18n="steps.1.p">Créez votre compte, choisissez la prestation et le créneau qui vous arrange.</p>
+            </article>
+            <article class="pin-step" data-step="1">
+              <h2 data-i18n="steps.2.h">Confirmez en deux temps</h2>
+              <p data-i18n="steps.2.p">Un code reçu par e-mail protège votre compte à chaque connexion.</p>
+            </article>
+            <article class="pin-step" data-step="2">
+              <h2 data-i18n="steps.3.h">Détendez-vous au salon</h2>
+              <p data-i18n="steps.3.p">Un échange pour comprendre vos envies, puis la coupe ou le soin choisis.</p>
+            </article>
+            <article class="pin-step" data-step="3">
+              <h2 data-i18n="steps.4.h">Repartez rayonnant</h2>
+              <p data-i18n="steps.4.p">Des conseils d'entretien et un prochain rendez-vous en quelques clics.</p>
+            </article>
+          </div>
+          <div class="pin-dots" id="pinDots" role="group" aria-label="Étapes" data-i18n-attr="aria-label:steps.group">
+            <button type="button" data-go="0" aria-label="1" aria-current="step">1</button>
+            <button type="button" data-go="1" aria-label="2">2</button>
+            <button type="button" data-go="2" aria-label="3">3</button>
+            <button type="button" data-go="3" aria-label="4">4</button>
+          </div>
+        </div>
+        <div class="flip-wrap" aria-hidden="true">
+          <div class="flip" id="flip">
+            <div class="face face-a" id="faceA"></div>
+            <div class="face face-b" id="faceB"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="univers" aria-labelledby="univTitle">
+    <div class="wrap">
+      <h2 class="section-title reveal" id="univTitle" data-i18n="univ.title">Nos univers</h2>
+      <div class="univ-grid">
+        <a class="univ-card tilt reveal" href="/coiffures">
+          <span class="outline-num" aria-hidden="true">01</span>
+          <h3 data-i18n="nav.hair">Coiffures</h3>
+          <p data-i18n="univ.hair">Coupes femme, homme et enfant, couleurs, balayages et coiffures de cérémonie.</p>
+          <span class="more" data-i18n="univ.see">Découvrir</span>
+        </a>
+        <a class="univ-card tilt reveal" href="/soins">
+          <span class="outline-num" aria-hidden="true">02</span>
+          <h3 data-i18n="nav.care">Soins</h3>
+          <p data-i18n="univ.care">Hydratation, réparation, cuir chevelu et brillance pour des cheveux en pleine santé.</p>
+          <span class="more" data-i18n="univ.see">Découvrir</span>
+        </a>
+        <a class="univ-card tilt reveal" href="/forfaits">
+          <span class="outline-num" aria-hidden="true">03</span>
+          <h3 data-i18n="nav.packs">Forfaits</h3>
+          <p data-i18n="univ.packs">Des formules complètes à prix avantageux : coupe, couleur, soin et coiffage.</p>
+          <span class="more" data-i18n="univ.see">Découvrir</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="horaires" aria-labelledby="hoursTitle">
+    <div class="wrap two-col">
+      <div class="reveal">
+        <h2 class="section-title" id="hoursTitle" data-i18n="hours.title">Horaires d'ouverture</h2>
+        <table class="hours" id="hoursTable">
+          <caption class="sr-only" data-i18n="hours.title">Horaires d'ouverture</caption>
+          <tbody></tbody>
+        </table>
+        <p class="muted small" data-i18n="hours.note">Les horaires peuvent varier les jours fériés.</p>
+      </div>
+      <div class="reveal">
+        <h2 class="section-title" data-i18n="where.title">Nous trouver</h2>
+        <p data-bind="addr">[Adresse à compléter]</p>
+        <p><a data-bind="phone" data-href="tel" href="/rendez-vous">[Téléphone à compléter]</a></p>
+        <div class="map-box" id="mapBox" data-map hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <h2 id="ctaTitle" data-i18n="cta.title">Une envie de changement ?</h2>
+      <p data-i18n="cta.p">Réservez votre créneau en quelques minutes.</p>
+      <a class="btn btn-primary btn-lg" href="/rendez-vous" data-i18n="hero.cta1">Prendre rendez-vous</a>
+    </div>
+  </section>
+
+</main>
+<!--#include footer-->
+<script src="/js/i18n.js" defer></script>
+<script src="/js/app.js" defer></script>
+</body>
+</html>

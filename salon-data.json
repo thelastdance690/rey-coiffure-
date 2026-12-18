@@ -1,0 +1,318 @@
+{
+  "name": "Rey Coiffure",
+  "timezone": "Europe/Paris",
+  "address": {
+    "line1": "[Adresse à compléter]",
+    "line2": "[Code postal et ville à compléter]"
+  },
+  "phone": "[Téléphone à compléter]",
+  "email": "[E-mail du salon à compléter]",
+  "booking": {
+    "slotStepMin": 30,
+    "capacity": 2,
+    "leadMinutes": 60,
+    "maxAdvanceDays": 60,
+    "cancelHours": 24,
+    "maxUpcomingPerUser": 3
+  },
+  "hours": {
+    "1": [],
+    "2": [
+      [
+        "09:00",
+        "12:30"
+      ],
+      [
+        "14:00",
+        "19:00"
+      ]
+    ],
+    "3": [
+      [
+        "09:00",
+        "12:30"
+      ],
+      [
+        "14:00",
+        "19:00"
+      ]
+    ],
+    "4": [
+      [
+        "09:00",
+        "12:30"
+      ],
+      [
+        "14:00",
+        "19:00"
+      ]
+    ],
+    "5": [
+      [
+        "09:00",
+        "12:30"
+      ],
+      [
+        "14:00",
+        "19:00"
+      ]
+    ],
+    "6": [
+      [
+        "08:30",
+        "17:00"
+      ]
+    ],
+    "0": []
+  },
+  "closedDates": [
+    "2026-12-25",
+    "2027-01-01"
+  ],
+  "services": [
+    {
+      "id": "coupe-femme",
+      "cat": "hair",
+      "minutes": 60,
+      "price": 38,
+      "from": true,
+      "name": {
+        "fr": "Coupe femme",
+        "en": "Women's cut"
+      },
+      "desc": {
+        "fr": "Shampoing, coupe et coiffage adaptés à votre visage et à votre quotidien.",
+        "en": "Shampoo, cut and styling suited to your face and your daily routine."
+      }
+    },
+    {
+      "id": "coupe-homme",
+      "cat": "hair",
+      "minutes": 30,
+      "price": 24,
+      "from": true,
+      "name": {
+        "fr": "Coupe homme",
+        "en": "Men's cut"
+      },
+      "desc": {
+        "fr": "Coupe aux ciseaux ou à la tondeuse, finitions soignées.",
+        "en": "Scissor or clipper cut with clean finishing."
+      }
+    },
+    {
+      "id": "coupe-enfant",
+      "cat": "hair",
+      "minutes": 30,
+      "price": 16,
+      "from": true,
+      "name": {
+        "fr": "Coupe enfant (moins de 12 ans)",
+        "en": "Children's cut (under 12)"
+      },
+      "desc": {
+        "fr": "Une coupe rapide et tout en douceur pour les plus jeunes.",
+        "en": "A quick, gentle cut for younger clients."
+      }
+    },
+    {
+      "id": "brushing",
+      "cat": "hair",
+      "minutes": 30,
+      "price": 22,
+      "from": true,
+      "name": {
+        "fr": "Brushing",
+        "en": "Blow-dry"
+      },
+      "desc": {
+        "fr": "Un brushing lissant, volumineux ou wavy selon votre envie.",
+        "en": "Smooth, voluminous or wavy: your choice of finish."
+      }
+    },
+    {
+      "id": "coloration",
+      "cat": "hair",
+      "minutes": 90,
+      "price": 55,
+      "from": true,
+      "name": {
+        "fr": "Coloration",
+        "en": "Colour"
+      },
+      "desc": {
+        "fr": "Couleur de base ou racines, avec un diagnostic avant application.",
+        "en": "All-over colour or root touch-up, with a consultation first."
+      }
+    },
+    {
+      "id": "balayage",
+      "cat": "hair",
+      "minutes": 150,
+      "price": 95,
+      "from": true,
+      "name": {
+        "fr": "Balayage et mèches",
+        "en": "Balayage and highlights"
+      },
+      "desc": {
+        "fr": "Un éclaircissement progressif et naturel, travaillé sur mesure.",
+        "en": "A soft, natural lightening, tailored to you."
+      }
+    },
+    {
+      "id": "chignon",
+      "cat": "hair",
+      "minutes": 60,
+      "price": 55,
+      "from": true,
+      "name": {
+        "fr": "Chignon et coiffure de cérémonie",
+        "en": "Updo and occasion styling"
+      },
+      "desc": {
+        "fr": "Mariage, soirée ou grande occasion : une coiffure qui tient toute la journée.",
+        "en": "Wedding, party or big occasion: a style that lasts all day."
+      }
+    },
+    {
+      "id": "soin-hydratant",
+      "cat": "care",
+      "minutes": 30,
+      "price": 20,
+      "from": false,
+      "name": {
+        "fr": "Soin hydratant en profondeur",
+        "en": "Deep hydrating treatment"
+      },
+      "desc": {
+        "fr": "Un masque nourrissant qui rend souplesse et douceur aux cheveux secs.",
+        "en": "A nourishing mask that restores softness to dry hair."
+      }
+    },
+    {
+      "id": "soin-reparateur",
+      "cat": "care",
+      "minutes": 30,
+      "price": 25,
+      "from": false,
+      "name": {
+        "fr": "Soin réparateur",
+        "en": "Repair treatment"
+      },
+      "desc": {
+        "fr": "Pour les cheveux abîmés par la chaleur, les colorations ou les décolorations.",
+        "en": "For hair damaged by heat, colour or bleaching."
+      }
+    },
+    {
+      "id": "soin-cuir-chevelu",
+      "cat": "care",
+      "minutes": 30,
+      "price": 22,
+      "from": false,
+      "name": {
+        "fr": "Soin du cuir chevelu",
+        "en": "Scalp treatment"
+      },
+      "desc": {
+        "fr": "Un soin purifiant ou apaisant, avec massage, pour un cuir chevelu confortable.",
+        "en": "A purifying or soothing treatment with massage for a comfortable scalp."
+      }
+    },
+    {
+      "id": "soin-brillance",
+      "cat": "care",
+      "minutes": 20,
+      "price": 18,
+      "from": false,
+      "name": {
+        "fr": "Soin éclat et brillance",
+        "en": "Shine treatment"
+      },
+      "desc": {
+        "fr": "Ravive et protège la couleur, pour un cheveu lumineux.",
+        "en": "Revives and protects colour for brighter hair."
+      }
+    },
+    {
+      "id": "forfait-classique",
+      "cat": "packs",
+      "minutes": 75,
+      "price": 52,
+      "from": true,
+      "includes": [
+        "coupe-femme",
+        "brushing"
+      ],
+      "name": {
+        "fr": "Forfait Coupe et brushing",
+        "en": "Cut and blow-dry pack"
+      },
+      "desc": {
+        "fr": "L'essentiel en une seule séance, coiffage compris.",
+        "en": "The essentials in a single visit, styling included."
+      }
+    },
+    {
+      "id": "forfait-couleur",
+      "cat": "packs",
+      "minutes": 150,
+      "price": 98,
+      "from": true,
+      "includes": [
+        "coloration",
+        "coupe-femme",
+        "brushing"
+      ],
+      "name": {
+        "fr": "Forfait Couleur complète",
+        "en": "Full colour pack"
+      },
+      "desc": {
+        "fr": "Coloration, coupe et brushing pour un look renouvelé.",
+        "en": "Colour, cut and blow-dry for a fresh look."
+      }
+    },
+    {
+      "id": "forfait-soin",
+      "cat": "packs",
+      "minutes": 105,
+      "price": 68,
+      "from": true,
+      "includes": [
+        "coupe-femme",
+        "soin-hydratant",
+        "brushing"
+      ],
+      "name": {
+        "fr": "Forfait Coupe, soin et brushing",
+        "en": "Cut, treatment and blow-dry pack"
+      },
+      "desc": {
+        "fr": "Une parenthèse bien-être : coupe, soin hydratant et brushing.",
+        "en": "A little pause: cut, hydrating treatment and blow-dry."
+      }
+    },
+    {
+      "id": "forfait-homme",
+      "cat": "packs",
+      "minutes": 60,
+      "price": 42,
+      "from": true,
+      "includes": [
+        "coupe-homme",
+        "soin-cuir-chevelu"
+      ],
+      "name": {
+        "fr": "Forfait Homme",
+        "en": "Men's pack"
+      },
+      "desc": {
+        "fr": "Coupe et soin du cuir chevelu avec massage.",
+        "en": "Cut and scalp treatment with massage."
+      }
+    }
+  ],
+  "mapEmbedUrl": ""
+}
